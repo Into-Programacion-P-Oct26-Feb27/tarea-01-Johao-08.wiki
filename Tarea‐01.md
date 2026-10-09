@@ -143,12 +143,15 @@ https://www.ensalza.com/blog/diccionario/que-es-ruby-programacion/
 1. ¿Cuál es el lenguaje más antiguo de los investigados?
 
 FORTRAN, fue desarrollado en 1957
+
 2. ¿Cuál es el lenguaje más reciente?
 
 Ruby y PHP ambos fueron lanzados en el mismo año
+
 3. ¿Por qué cree que lenguajes antiguos como COBOL o FORTRAN todavía se utilizan?
 
 Porque ambos funcionan bien y reemplazarlos puede ser complicado, ya que estos lenguajes se utilizan en sistemas de bancos, entidades gubernamentales entre otros, así que modificar estos sistemas puede traer riesgos de fallas operativas
+
 4. ¿Cómo comprobó que la información encontrada era confiable?
 
  A través de comparación de diferentes paginas web y con ayuda de la inteligencia artificial para confirmar lo investigado
