@@ -47,7 +47,7 @@ Complete la información
 
 | Aspecto | Información |
 |---|---|
-| Año de creación | |
+| Año de creación |1979 |
 | Creador o institución | Creado por Bjarne Stroustrup en los Laboratorios Bell como una extensión del lenguaje de programación C |
 | ¿Para qué fue creado? | Para ofrecer un mayor control sobre los recursos del sistema, combinando la eficiencia de C con las ventajas de los lenguajes modernos. C++ permite a los programadores crear aplicaciones que van desde software de sistemas hasta videojuegos y aplicaciones de alto rendimiento, gracias a su capacidad para gestionar memoria y su flexibilidad. |
 | Característica principal | Su capacidad para combinar un alto rendimiento y un control directo del hardware (bajo nivel) con un alto nivel de abstracción, destacando por ser un lenguaje multiparadigma (orientado a objetos, estructurado y genérico) que actúa como una extensión del lenguaje  |
